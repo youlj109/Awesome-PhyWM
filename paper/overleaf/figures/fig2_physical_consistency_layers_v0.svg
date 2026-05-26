@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+</marker>
+<style>text{font-family:Arial, sans-serif}.title{font-size:22px;font-weight:700;fill:#111827}.subtitle{font-size:12px;fill:#4b5563}.label{font-size:13px;font-weight:700;fill:#111827}.small{font-size:11px;fill:#334155}.tiny{font-size:10px;fill:#475569}</style>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="36" class="title">Layered Physical Consistency</text>
+<text x="28" y="58" class="subtitle">Lower layers are necessary but insufficient; higher layers become critical for action and closed-loop use.</text>
+<rect x="72" y="88" width="790" height="31" rx="8" fill="#7c3aed" opacity="0.13" stroke="#7c3aed"/>
+<text x="90" y="109" class="label">Closed-loop stability</text>
+<text x="302" y="109" class="small">Survives repeated interaction</text>
+<rect x="90" y="126" width="754" height="31" rx="8" fill="#2563eb" opacity="0.13" stroke="#2563eb"/>
+<text x="108" y="147" class="label">Counterfactual validity</text>
+<text x="320" y="147" class="small">Correct futures under changed mass, force, material, or obstacle</text>
+<rect x="108" y="164" width="718" height="31" rx="8" fill="#0891b2" opacity="0.13" stroke="#0891b2"/>
+<text x="126" y="185" class="label">Action causality</text>
+<text x="338" y="185" class="small">Actions produce plausible consequences</text>
+<rect x="126" y="202" width="682" height="31" rx="8" fill="#059669" opacity="0.13" stroke="#059669"/>
+<text x="144" y="223" class="label">Conservation constraints</text>
+<text x="356" y="223" class="small">Mass, volume, momentum, energy when applicable</text>
+<rect x="144" y="240" width="646" height="31" rx="8" fill="#65a30d" opacity="0.13" stroke="#65a30d"/>
+<text x="162" y="261" class="label">Material behavior</text>
+<text x="374" y="261" class="small">Rigid, elastic, plastic, granular, fluid, cloth</text>
+<rect x="162" y="278" width="610" height="31" rx="8" fill="#ca8a04" opacity="0.13" stroke="#ca8a04"/>
+<text x="180" y="299" class="label">Dynamic consistency</text>
+<text x="392" y="299" class="small">Gravity, force, contact, collision, friction</text>
+<rect x="180" y="316" width="574" height="31" rx="8" fill="#ea580c" opacity="0.13" stroke="#ea580c"/>
+<text x="198" y="337" class="label">Kinematic consistency</text>
+<text x="410" y="337" class="small">Velocity, acceleration, smooth trajectories</text>
+<rect x="198" y="354" width="538" height="31" rx="8" fill="#dc2626" opacity="0.13" stroke="#dc2626"/>
+<text x="216" y="375" class="label">Geometric consistency</text>
+<text x="428" y="375" class="small">Depth, scale, support, occlusion, camera motion</text>
+<rect x="216" y="392" width="502" height="31" rx="8" fill="#be123c" opacity="0.13" stroke="#be123c"/>
+<text x="234" y="413" class="label">Temporal coherence</text>
+<text x="446" y="413" class="small">No jitter, discontinuity, or looping artifacts</text>
+<rect x="234" y="430" width="466" height="31" rx="8" fill="#475569" opacity="0.13" stroke="#475569"/>
+<text x="252" y="451" class="label">Appearance continuity</text>
+<text x="464" y="451" class="small">Identity, texture, count, and shape persistence</text>
+<text x="900" y="140" class="label">Key reading</text>
+<text x="900" y="170" class="small" text-anchor="start">Visual quality lives near the bottom.</text>
+<text x="900" y="185" class="small" text-anchor="start">Planning and control require the top.</text>
+<text x="900" y="200" class="small" text-anchor="start">A benchmark should state which layers</text>
+<text x="900" y="215" class="small" text-anchor="start">it actually measures.</text>
+</svg>

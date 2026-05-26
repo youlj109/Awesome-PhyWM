@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="450" viewBox="0 0 1080 450">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+</marker>
+<style>text{font-family:Arial, sans-serif}.title{font-size:22px;font-weight:700;fill:#111827}.subtitle{font-size:12px;fill:#4b5563}.label{font-size:13px;font-weight:700;fill:#111827}.small{font-size:11px;fill:#334155}.tiny{font-size:10px;fill:#475569}</style>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="36" class="title">Representation Spectrum for Physical World Models</text>
+<text x="28" y="58" class="subtitle">The core tradeoff is visual scale versus physical auditability. Hybrid representations try to keep both.</text>
+<circle cx="115" cy="178" r="55" fill="#fee2e2" stroke="#94a3b8"/>
+<text x="115" y="174" class="label" text-anchor="middle">Pixels</text>
+<text x="115" y="195" class="tiny" text-anchor="middle">high visual coverage</text>
+<line x1="172" y1="178" x2="220" y2="178" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="280" cy="178" r="55" fill="#ffedd5" stroke="#94a3b8"/>
+<text x="280" y="174" class="label" text-anchor="middle">Latent tokens</text>
+<text x="280" y="195" class="tiny" text-anchor="middle">scalable but entangled</text>
+<line x1="337" y1="178" x2="385" y2="178" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="445" cy="178" r="55" fill="#fef3c7" stroke="#94a3b8"/>
+<text x="445" y="174" class="label" text-anchor="middle">Objects / slots</text>
+<text x="445" y="195" class="tiny" text-anchor="middle">identity and relations</text>
+<line x1="502" y1="178" x2="550" y2="178" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="610" cy="178" r="55" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="610" y="174" class="label" text-anchor="middle">Particles / fields</text>
+<text x="610" y="195" class="tiny" text-anchor="middle">fluids, cloth, granular</text>
+<line x1="667" y1="178" x2="715" y2="178" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="775" cy="178" r="55" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="775" y="174" class="label" text-anchor="middle">3D / 4D Gaussians</text>
+<text x="775" y="195" class="tiny" text-anchor="middle">renderable state</text>
+<line x1="832" y1="178" x2="880" y2="178" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="940" cy="178" r="55" fill="#ede9fe" stroke="#94a3b8"/>
+<text x="940" y="174" class="label" text-anchor="middle">Simulator states</text>
+<text x="940" y="195" class="tiny" text-anchor="middle">poses, contacts, materials</text>
+<line x1="115" y1="286" x2="940" y2="286" stroke="#94a3b8" stroke-width="2"/>
+<line x1="120" y1="286" x2="112" y2="286" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="940" y1="286" x2="1000" y2="286" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="115" y="318" class="label" text-anchor="middle">visual fidelity and data scale</text>
+<text x="950" y="318" class="label" text-anchor="middle">physical interpretability and control</text>
+<rect x="330" y="355" width="430" height="60" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="545" y="381" class="label" text-anchor="middle">Survey thesis</text>
+<text x="545" y="403" class="small" text-anchor="middle">physical world models need renderable, learnable, and simulatable state</text>
+</svg>

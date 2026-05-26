@@ -1,0 +1,86 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\caption{Representative method taxonomy by representation, physical signal, and entry point.}
+\label{tab:method_taxonomy}
+\begin{tabular}{p{0.16\linewidth} p{0.06\linewidth} p{0.13\linewidth} p{0.15\linewidth} p{0.13\linewidth} p{0.17\linewidth} p{0.13\linewidth}}
+\toprule
+Method & Year & Domain & Representation & Entry point & Main strength & Main limitation \\
+\midrule
+World Models & 2018 & Model-based RL & Latent state & Dynamics & Canonical learned world-model formulation & Not visual/physical-rich by modern standards \\
+PlaNet & 2018 & Model-based RL & Latent dynamics & Dynamics & Learns dynamics from pixels & Limited visual richness and physical explicitness \\
+Dreamer & 2019 & Model-based RL & Latent dynamics & Dynamics/objective & Scalable latent imagination for policy learning & Task dynamics not explicit physical laws \\
+Interaction Networks & 2016 & Neural physical simulation & Objects and relations & Representation/dynamics & Object-relation inductive bias & Simplified object systems \\
+Graph Network-based Simulators & 2020 & Neural physical simulation & Particles and graphs & Dynamics & Handles fluids granular deformables & Needs state/particle supervision \\
+Hamiltonian Neural Networks & 2019 & Physics-inspired dynamics & Continuous state & Dynamics & Conservation-law bias & Assumes Hamiltonian form \\
+Lagrangian Neural Networks & 2020 & Physics-inspired dynamics & Continuous state & Dynamics & Energy-based physical inductive bias & Hard for perception-heavy tasks \\
+DiffTaichi & 2019 & Differentiable physics & Simulator state & Dynamics/inference & Gradient-based physical optimization & Simulator coverage and long-horizon gradients \\
+PhysGaussian & 2023 & 3D dynamic simulation & 3D Gaussians + particles & Dynamics/representation & Renderable and simulatable state & Limited scene complexity \\
+PhysCtrl & 2025 & Video generation & Video latent + 3D point trajectories & Representation/control & Controllable physical motion & Mapping prompts to physical controls \\
+NewtonGen & 2025 & Video generation & Latent video state & Dynamics & Explicit Newtonian motion prior & Narrower than full physical world \\
+Hamiltonian World Models & 2026 & Generative world modeling & Latent phase space & Representation/dynamics & Physical phase-space framing for visual world models & Mostly conceptual and not yet a full benchmarked video system \\
+LaWM & 2026 & Visual world prediction & Learned generalized coordinates & Dynamics & Structure-preserving long-horizon rollouts & Depends on learned latent coordinates and physical-regime coverage \\
+DreamSAC & 2026 & Control world modeling & Invariant latent state & Data/dynamics & Targets extrapolative physical generalization & Focused on simulation tasks \\
+Gravity post-training & 2025 & Video generation & Video model latent/reward & Objective & Concrete measurable physical reward & Mostly gravity-specific \\
+ProPhy & 2025 & Video generation & Video latent + experts & Objective/evaluation & Broad physical expert framing & Depends on judge/expert coverage \\
+PhysChoreo & 2025 & Video generation & Part-aware representation & Representation/control & Part-level physical editability & Requires robust part/property inference \\
+Goal Force & 2026 & Video generation & Video latent + force goals & Control/objective & Causal physical control primitive & Force abstraction may be incomplete \\
+PhysRVG & 2026 & Video generation & Video model policy & Objective & Unified RL framing for physical constraints & Reward design and RL stability \\
+PhyWorld & 2026 & Video world model & Video latent & Objective/evaluation & Per-law physical scoring & May overfit benchmarked laws \\
+NEWTON & 2026 & Video generation & Tool-augmented video conditioning & Objective/inference & Sufficient dynamic and verifiable conditioning without editing generator & Tool and verifier reliability \\
+World-R1 & 2026 & Text-to-video generation & Video foundation model latent & Objective & Improves 3D consistency without architecture changes & Rewards may privilege geometric rigidity over full dynamics \\
+PISVG & 2026 & Video generation & 4D scene + video latent & Inference/dynamics & Explicit simulated future guidance & Sensitive to reconstruction and parameter errors \\
+RealWonder & 2026 & Interactive video & Action-conditioned video state & Dynamics/inference & Real-time physical interaction & Limited simulator complexity \\
+Mirage2Matter & 2026 & Gaussian world model & 3D Gaussians & Representation/dynamics & Connects video reconstruction to physical rollout & Requires reliable 3D/physics inference \\
+ContactGaussian-WM & 2026 & Gaussian world model & Gaussian appearance + collision geometry & Representation/dynamics & Strong contact-rich rigid-body modeling & Limited deformable/fluid behavior \\
+Neural Gaussian Force Fields & 2026 & 4D dynamics & 3D Gaussians + force fields & Dynamics/representation & Fast interactive physically grounded 4D prediction & Requires multi-view inputs and collision-style supervision \\
+DynamicVerse & 2025 & 4D world modeling & Multimodal 4D physical state & Data/representation & Covers many 4D world-model training signals & Dataset/simulator assumptions and transfer need validation \\
+PanoWorld & 2026 & Panoramic video world model & Panoramic latent state + depth/trajectory constraints & Representation/objective & Panoramic generation as geometry-consistent world modeling & Focuses on geometric consistency more than contact dynamics \\
+GeoWorld & 2026 & Geometric world model & Hyperbolic geometric latent hierarchy & Representation/dynamics & Encodes hierarchical geometric world structure & Does not by itself solve force/material dynamics \\
+GVP-WM & 2026 & Video planning & Latent world-model trajectories & Inference/control & Projects generated video plans onto feasible action sequences & Requires learned action-conditioned world model \\
+Neural Fields as World Models & 2026 & Model-based control & Spatial neural fields & Representation/dynamics & Preserves sensory topology for physical prediction & Early experimental scope and limited visual complexity \\
+PhysInOne & 2026 & Visual physics learning & Simulator-generated multimodal videos & Data/evaluation & Supports training and benchmark analysis across many laws & Synthetic-to-real gap and benchmark overfitting \\
+PhysForge & 2026 & Interactive assets & Physics-grounded 3D assets & Data/representation & Creates controllable physical scene assets & Asset-level grounding is not full rollout consistency \\
+DriveDreamer & 2023 & Autonomous driving & Multiview video latent & Data/control & Early real-world driving world model & Physical constraints implicit \\
+Vista & 2024 & Autonomous driving & Driving video world model & Objective/control & High-fidelity driving control & Physical guarantees limited \\
+GAIA-2 & 2025 & Autonomous driving & Multi-view structured conditions & Representation/control & Structured driving conditions & Requires domain-specific annotations \\
+GenieDrive & 2025 & Autonomous driving & 4D occupancy + video & Representation/control & Intermediate physical scene structure & Driving-specific \\
+PhyGenesis & 2026 & Autonomous driving & Driving video + trajectory correction & Objective/inference & Targets physically difficult ego trajectories & Driving-specific \\
+UniSim & 2023 & Embodied simulation & Interactive video/world state & Data/dynamics & General interactive simulation & Physical state implicit \\
+RoboDreamer & 2024 & Robotics & Compositional video world model & Data/control & Connects video generation to manipulation & Physical details often implicit \\
+RoboScape & 2025 & Robotics & Depth + keypoint dynamics & Representation/dynamics & Physical plausibility for robots & Limited physical regimes \\
+Ctrl-World & 2025 & Robotics & Multi-view video world state & Control/representation & Connects action controllability with generated futures & Physical validity depends on learned visual dynamics \\
+MIND-V & 2025 & Robotics & Hierarchical video generation & Objective/control & Long-horizon manipulation focus & Depends on reward fidelity \\
+DexWM & 2025 & Dexterous manipulation & Human-video-conditioned world state & Data/control & Leverages broad human manipulation videos for dexterity & Embodiment gap between human and robot hands \\
+ABot-PhysWorld & 2026 & Robotics & Diffusion transformer world model & Objective & Robotic physics alignment at scale & Recent; needs external validation \\
+Visuo-Tactile World Models & 2026 & Robotics multimodal & Visual+tactile state & Data/representation & Improves contact grounding & Requires tactile datasets and sensors \\
+GaussianDream & 2026 & Robotics & Future 3D Gaussians & Representation/control & Provides dense physically/geometrically grounded policy supervision & Relies on 3D reconstruction and manipulation-domain coverage \\
+WorldCam & 2026 & Interactive worlds & Camera-pose-conditioned 3D video & Representation/control & Geometric action representation & Physical forces implicit \\
+Matrix-Game & 2025 & Interactive worlds & Streaming video state & Control/inference & Interactive long-rollout ability & Physical laws mostly implicit \\
+StableWorld & 2026 & Interactive worlds & Long video state & Inference/objective & Targets interactive drift & Not necessarily explicit physics \\
+PhysCorr & 2025 & Text-to-video generation & Video model latent & Objective & Balances physical constraints with perceptual quality & Reward coverage and preference construction remain limiting \\
+PhysMaster & 2025 & Video generation & Physical representation latent & Objective/representation & Targets physical representation rather than only output preference & Requires robust physical reward signals \\
+PhyPrompt & 2026 & Text-to-video generation & Prompt-level physical specification & Inference/objective & Improves physical plausibility without model retraining & Limited by prompt expressivity and downstream generator capacity \\
+PhysVideo-XView & 2026 & Video generation & Cross-view geometry state & Representation/objective & Constrains motion from complementary 3D views & Geometry guidance does not guarantee material dynamics \\
+PhysAlign & 2026 & Image-to-video generation & Feature + 3D representation & Representation/objective & Improves physics coherence from image conditions & Depends on reliable 3D representation extraction \\
+Event-Centric Causal Thought & 2026 & Video generation & Event chain representation & Inference & Injects causal structure before generation & Reasoning chain quality and generator adherence are bottlenecks \\
+Geometry Forcing & 2026 & Video world modeling & Video diffusion latent + geometric foundation features & Representation/objective & Improves 3D consistency in camera and action conditioned videos & Geometry consistency still falls short of full dynamics \\
+Phys4D & 2026 & 4D world modeling & 4D geometry + motion representation & Data/representation/objective & Bridges video diffusion to physics-consistent 4D representations & Requires simulated supervision and proxy physical evaluation \\
+DeformMaster & 2026 & Deformable object world model & Physics-neural deformation state & Dynamics/representation & Targets deformable objects with action rollout and rendering & Requires object-specific video inference and material estimation \\
+OrbiSim & 2026 & Embodied simulation & Differentiable scene assets + neural dynamics & Dynamics/control & Connects physical state transitions visual rendering and RL optimization & Robotics scope and differentiable contact remain hard \\
+VLIPP & 2025 & Video generation & Vision-language planning state & Inference & Improves physical plausibility before generation & Planner correctness and generator adherence remain bottlenecks \\
+PhysVideoGenerator & 2026 & Video generation & Latent physical guidance & Representation/inference & Injects physical guidance without full simulator reconstruction & Latent physical factors may be hard to validate \\
+PhysVid & 2026 & Video generation & Local physical condition maps & Representation/control & Targets region-specific physical behavior & Requires reliable physical localization and conditioning \\
+Phantom & 2026 & Video generation & Physics-aware video representation & Representation/dynamics & Injects inferred physical state into generation & Latent physics may remain hard to interpret or verify \\
+MatPhys & 2026 & Deformable object simulation & Part-level material-aware spring-mass parameters & Representation/dynamics & Improves cross-scene material consistency from monocular video & Limited by simplified spring-mass parameterization and observation ambiguity \\
+DiffWind & 2026 & Wind-object dynamics & Wind field + particle object state + 3D Gaussians & Dynamics/representation & Models invisible wind-object interaction with physical constraints & Narrow wind-driven domain and optimization cost \\
+PhysX-Anything & 2025 & Simulation-ready assets & Physical 3D asset representation & Data/representation & Creates sim-ready articulated assets from a single image & Asset-level grounding does not guarantee rollout validity \\
+PhyCo & 2026 & Video generation & Pixel-aligned physical property maps & Data/representation/objective & Learns continuously controllable physical priors without simulator at inference & Synthetic scope and judge transfer remain limiting \\
+PhyMotion & 2026 & Human video generation & Recovered SMPL body + simulator state & Objective/evaluation & Provides interpretable physics-grounded reward for human motion & Body recovery errors and narrow human-motion domain remain limiting \\
+PhysGen-Robot & 2026 & Robotic manipulation & Continuous video-action physical tokens & Representation/control & Transfers physical intuition from video pretraining to robot control & Implicit physics may fail outside video priors \\
+Explicit World Model Manipulation & 2026 & Open-world manipulation & Digital twin simulator state & Representation/inference & Zero-shot physical manipulation without task demonstrations & Depends on reconstruction and simulator fidelity \\
+Geometry-Aware Heat Transfer WM & 2026 & Scientific physical modeling & Geometry-aware video/world-model state & Dynamics/representation & Extends world-model framing to thermal fluid phenomena & Narrow scientific setting and not an interactive visual generator \\
+\bottomrule
+\end{tabular}
+\end{table*}

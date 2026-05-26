@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="500" viewBox="0 0 930 500">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+</marker>
+<style>text{font-family:Arial, sans-serif}.title{font-size:22px;font-weight:700;fill:#111827}.subtitle{font-size:12px;fill:#4b5563}.label{font-size:13px;font-weight:700;fill:#111827}.small{font-size:11px;fill:#334155}.tiny{font-size:10px;fill:#475569}</style>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="36" class="title">Survey-Level Takeaways</text>
+<text x="28" y="58" class="subtitle">A compact summary slide for the paper narrative.</text>
+<circle cx="70" cy="113" r="20" fill="#2563eb" opacity="0.82"/>
+<text x="70" y="119" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="110" y="108" class="label">Visual realism is not physical validity</text>
+<text x="110" y="131" class="small">High-quality frames can still violate force, contact, material, or causality.</text>
+<circle cx="70" cy="185" r="20" fill="#2563eb" opacity="0.82"/>
+<text x="70" y="191" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="110" y="180" class="label">State matters</text>
+<text x="110" y="203" class="small">Physics needs objects, geometry, particles, fields, Gaussians, or simulator variables.</text>
+<circle cx="70" cy="257" r="20" fill="#2563eb" opacity="0.82"/>
+<text x="70" y="263" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="110" y="252" class="label">Evaluation must be law-specific</text>
+<text x="110" y="275" class="small">Benchmarks should map to explicit physical properties and observables.</text>
+<circle cx="70" cy="329" r="20" fill="#2563eb" opacity="0.82"/>
+<text x="70" y="335" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="110" y="324" class="label">Intervention is the harder test</text>
+<text x="110" y="347" class="small">Robotics, driving, and interactive worlds reveal errors hidden in passive videos.</text>
+<circle cx="70" cy="401" r="20" fill="#2563eb" opacity="0.82"/>
+<text x="70" y="407" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="110" y="396" class="label">The future is hybrid</text>
+<text x="110" y="419" class="small">Foundation visual priors need falsifiable physical state and simulator-aware correction.</text>
+</svg>

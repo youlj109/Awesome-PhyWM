@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+</marker>
+<style>text{font-family:Arial, sans-serif}.title{font-size:22px;font-weight:700;fill:#111827}.subtitle{font-size:12px;fill:#4b5563}.label{font-size:13px;font-weight:700;fill:#111827}.small{font-size:11px;fill:#334155}.tiny{font-size:10px;fill:#475569}</style>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="36" class="title">Method Design Space: How Physics Is Injected</text>
+<text x="28" y="58" class="subtitle">Counts come from the editable method taxonomy; bars are not rankings, but show where current work is concentrated.</text>
+<text x="70" y="124" class="label">Representation</text>
+<rect x="215" y="105" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="105" width="460" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="123" class="small">36</text>
+<text x="70" y="166" class="label">Dynamics</text>
+<rect x="215" y="147" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="147" width="357" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="165" class="small">28</text>
+<text x="70" y="208" class="label">Objective</text>
+<rect x="215" y="189" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="189" width="293" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="207" class="small">23</text>
+<text x="70" y="250" class="label">Control</text>
+<rect x="215" y="231" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="231" width="230" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="249" class="small">18</text>
+<text x="70" y="292" class="label">Inference</text>
+<rect x="215" y="273" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="273" width="166" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="291" class="small">13</text>
+<text x="70" y="334" class="label">Data</text>
+<rect x="215" y="315" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="315" width="153" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="333" class="small">12</text>
+<text x="70" y="376" class="label">Evaluation</text>
+<rect x="215" y="357" width="470" height="24" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+<rect x="215" y="357" width="51" height="24" rx="6" fill="#2563eb" opacity="0.74"/>
+<text x="700" y="375" class="small">4</text>
+<rect x="720" y="110" width="330" height="250" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="885" y="140" class="label" text-anchor="middle">Three questions for every method</text>
+<text x="750" y="175" class="small" text-anchor="start">1. Where is physical state represented?</text>
+<text x="750" y="193" class="small" text-anchor="start">   language, latent, object, field, simulator</text>
+<text x="750" y="211" class="small" text-anchor="start">2. When is physics enforced?</text>
+<text x="750" y="229" class="small" text-anchor="start">   before, during, after, or only evaluation</text>
+<text x="750" y="247" class="small" text-anchor="start">3. How falsifiable is the claim?</text>
+<text x="750" y="265" class="small" text-anchor="start">   quantitative, simulator, human, VLM, task</text>
+</svg>

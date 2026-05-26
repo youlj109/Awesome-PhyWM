@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="430" viewBox="0 0 1130 430">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+</marker>
+<style>text{font-family:Arial, sans-serif}.title{font-size:22px;font-weight:700;fill:#111827}.subtitle{font-size:12px;fill:#4b5563}.label{font-size:13px;font-weight:700;fill:#111827}.small{font-size:11px;fill:#334155}.tiny{font-size:10px;fill:#475569}</style>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="36" class="title">Where Physics Enters a World-Model Pipeline</text>
+<text x="28" y="58" class="subtitle">The strongest systems will likely combine several entry points rather than choosing only one.</text>
+<rect x="40" y="128" width="140" height="122" rx="10" fill="#dbeafe" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="110" y="157" class="label" text-anchor="middle">Data</text>
+<text x="56" y="185" class="small" text-anchor="start">simulators</text>
+<text x="56" y="202" class="small" text-anchor="start">real videos</text>
+<text x="56" y="219" class="small" text-anchor="start">interaction logs</text>
+<rect x="205" y="128" width="140" height="122" rx="10" fill="#dcfce7" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="275" y="157" class="label" text-anchor="middle">Representation</text>
+<text x="221" y="185" class="small" text-anchor="start">objects</text>
+<text x="221" y="202" class="small" text-anchor="start">particles</text>
+<text x="221" y="219" class="small" text-anchor="start">3DGS</text>
+<text x="221" y="236" class="small" text-anchor="start">sim states</text>
+<rect x="390" y="128" width="140" height="122" rx="10" fill="#fef3c7" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="460" y="157" class="label" text-anchor="middle">Dynamics</text>
+<text x="406" y="185" class="small" text-anchor="start">ODEs</text>
+<text x="406" y="202" class="small" text-anchor="start">force fields</text>
+<text x="406" y="219" class="small" text-anchor="start">differentiable physics</text>
+<rect x="575" y="128" width="140" height="122" rx="10" fill="#fae8ff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="645" y="157" class="label" text-anchor="middle">Generation</text>
+<text x="591" y="185" class="small" text-anchor="start">video</text>
+<text x="591" y="202" class="small" text-anchor="start">4D rollout</text>
+<text x="591" y="219" class="small" text-anchor="start">action future</text>
+<rect x="760" y="128" width="140" height="122" rx="10" fill="#ffe4e6" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="830" y="157" class="label" text-anchor="middle">Inference</text>
+<text x="776" y="185" class="small" text-anchor="start">sim-in-loop</text>
+<text x="776" y="202" class="small" text-anchor="start">TTO</text>
+<text x="776" y="219" class="small" text-anchor="start">agentic repair</text>
+<rect x="945" y="128" width="140" height="122" rx="10" fill="#e0e7ff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="1015" y="157" class="label" text-anchor="middle">Evaluation</text>
+<text x="961" y="185" class="small" text-anchor="start">law tests</text>
+<text x="961" y="202" class="small" text-anchor="start">closed loop</text>
+<text x="961" y="219" class="small" text-anchor="start">quant probes</text>
+<line x1="180" y1="190" x2="205" y2="190" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="365" y1="190" x2="390" y2="190" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="550" y1="190" x2="575" y2="190" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="735" y1="190" x2="760" y2="190" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="920" y1="190" x2="945" y2="190" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="320" y="315" width="520" height="80" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.2"/>
+<text x="580" y="344" class="label" text-anchor="middle">Objectives connect across the pipeline</text>
+<text x="580" y="369" class="small" text-anchor="middle">losses, rewards, RL, DPO, preferences, formal constraints</text>
+<line x1="580" y1="315" x2="460" y2="252" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="580" y1="315" x2="650" y2="252" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="840" y1="190" x2="600" y2="315" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+</svg>

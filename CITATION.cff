@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Awesome-PhyWM: Physically Consistent World Models"
+message: "If this repository helps your work, please cite the survey draft."
+type: dataset
+authors:
+  - family-names: Wu
+    given-names: Siyu

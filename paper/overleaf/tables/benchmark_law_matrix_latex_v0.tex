@@ -1,0 +1,49 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\caption{Benchmark-law matrix. Scores: 0 = not covered, 1 = indirect/weak, 2 = explicit, 3 = quantitative or interactive.}
+\label{tab:benchmark_law_matrix}
+\begin{tabular}{l l l cccccccccccccc}
+\toprule
+Benchmark & Year & Judge & Gra & Obj & Geo & Sup & Col & Fri & Mom & Def & Flu & Opt & Act & Ctr & Hor & CL \\
+\midrule
+FETV & 2023 & Human/VLM/automatic & 0 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+EvalCrafter & 2023 & Automatic/VLM/human & 0 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+VBench & 2023 & Automatic/VLM/human & 0 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+VBench++ & 2024 & Automatic/VLM/human & 0 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+VideoPhy & 2024 & VLM/human & 2 & 1 & 1 & 1 & 2 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+DEVIL & 2024 & Automatic/human & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+ChronoMagic-Bench & 2024 & Human/VLM & 1 & 1 & 1 & 0 & 0 & 1 & 0 & 1 & 1 & 0 & 0 & 0 & 1 & 0 \\
+Neuro-Symbolic Evaluation & 2024 & Formal/VLM & 1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 0 \\
+WorldSimBench & 2024 & Automatic/task/human & 1 & 1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 1 & 1 & 2 & 1 \\
+WorldScore & 2025 & Metric/VLM/human & 1 & 2 & 2 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 1 & 2 & 0 \\
+Physics-IQ & 2025 & VLM/human & 2 & 1 & 1 & 2 & 2 & 2 & 1 & 2 & 2 & 2 & 0 & 1 & 0 & 0 \\
+PhysBench & 2025 & VQA/task & 1 & 1 & 1 & 2 & 1 & 2 & 0 & 1 & 1 & 0 & 1 & 1 & 0 & 0 \\
+WorldModelBench & 2025 & VLM/human & 1 & 2 & 2 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 1 & 1 & 1 & 0 \\
+VideoPhy-2 & 2025 & VLM/human & 2 & 1 & 1 & 2 & 2 & 1 & 0 & 0 & 0 & 0 & 1 & 1 & 0 & 0 \\
+T2VPhysBench & 2025 & VLM/human & 3 & 1 & 1 & 2 & 2 & 2 & 2 & 1 & 1 & 1 & 1 & 1 & 0 & 0 \\
+WorldLens & 2025 & Task/human/automatic & 1 & 2 & 3 & 1 & 2 & 1 & 0 & 0 & 0 & 0 & 3 & 2 & 2 & 2 \\
+AV-Phys Bench & 2026 & VLM/human & 1 & 1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\
+WorldBench & 2026 & VLM/human & 2 & 2 & 2 & 2 & 2 & 2 & 1 & 1 & 1 & 1 & 1 & 2 & 1 & 0 \\
+WorldMark & 2026 & Task/VLM/human & 1 & 2 & 2 & 1 & 2 & 1 & 0 & 0 & 0 & 0 & 3 & 1 & 3 & 3 \\
+iWorld-Bench & 2026 & Task/VLM/human & 1 & 2 & 2 & 1 & 2 & 1 & 0 & 0 & 0 & 0 & 3 & 1 & 3 & 3 \\
+PhyGround & 2026 & VLM/human/model & 3 & 2 & 1 & 3 & 3 & 2 & 2 & 2 & 2 & 2 & 1 & 2 & 0 & 0 \\
+PhysInOne & 2026 & Simulator/ground truth/task & 3 & 2 & 2 & 3 & 3 & 2 & 2 & 3 & 3 & 2 & 1 & 2 & 1 & 0 \\
+WorldArena 2.0 & 2026 & Task/simulator/VLM & 1 & 2 & 2 & 2 & 2 & 2 & 1 & 1 & 0 & 0 & 3 & 2 & 3 & 3 \\
+QuantiPhy & 2025 & Quantitative measurement & 1 & 0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+PDI-Bench & 2026 & Quantitative geometry & 0 & 1 & 3 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+MIND & 2026 & Task/VLM/automatic & 0 & 2 & 1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 3 & 1 & 3 & 3 \\
+PhyGenBench & 2024 & VLM/LLM/human & 2 & 1 & 1 & 2 & 2 & 2 & 1 & 1 & 1 & 1 & 0 & 1 & 0 & 0 \\
+VBench-2.0 & 2025 & VLM/LLM/specialist/human & 1 & 1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 1 & 0 & 1 & 0 \\
+PhyCoBench & 2025 & Optical-flow predictor/human & 2 & 1 & 1 & 1 & 2 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 0 \\
+IPV-Bench & 2025 & VLM/human & 1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 1 & 3 & 0 & 0 \\
+PhyWorldBench & 2025 & Human/MLLM & 3 & 2 & 2 & 2 & 2 & 2 & 2 & 1 & 1 & 1 & 1 & 2 & 0 & 0 \\
+Physion-Eval & 2026 & Expert human reasoning & 2 & 2 & 2 & 2 & 2 & 2 & 1 & 2 & 1 & 1 & 1 & 1 & 1 & 0 \\
+\bottomrule
+\end{tabular}
+\vspace{0.4em}
+\begin{minipage}{0.98\linewidth}
+\footnotesize Gra: gravity; Obj: object permanence; Geo: geometry/scale; Sup: contact/support; Col: collision response; Fri: friction/material; Mom: momentum/energy; Def: deformation/elasticity; Flu: fluid dynamics; Opt: optics/reflection; Act: action causality; Ctr: counterfactual validity; Hor: long-horizon stability; CL: closed-loop evaluation.
+\end{minipage}
+\end{table*}

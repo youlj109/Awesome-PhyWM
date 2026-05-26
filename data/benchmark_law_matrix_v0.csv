@@ -1,0 +1,33 @@
+Benchmark,Year,Primary domain,Judge type,Gravity,Object permanence,Geometry/scale,Contact/support,Collision response,Friction/material,Momentum/energy,Deformation/elasticity,Fluid dynamics,Optics/reflection,Action causality,Counterfactual validity,Long-horizon stability,Closed-loop evaluation,Notes
+FETV,2023,General text-to-video,Human/VLM/automatic,0,1,1,0,0,0,0,0,0,0,0,0,1,0,General evaluation benchmark; useful baseline but not physics-specific.
+EvalCrafter,2023,General video generation,Automatic/VLM/human,0,1,1,0,0,0,0,0,0,0,0,0,1,0,Evaluates visual/content/motion quality rather than explicit physical laws.
+VBench,2023,General video generation,Automatic/VLM/human,0,1,1,0,0,0,0,0,0,0,0,0,1,0,Includes temporal quality and spatial relationship dimensions.
+VBench++,2024,General video generation,Automatic/VLM/human,0,1,1,0,0,0,0,0,0,0,0,0,1,0,Extends VBench; useful contrast to physical-law benchmarks.
+VideoPhy,2024,Text-to-video physical commonsense,VLM/human,2,1,1,1,2,1,0,0,0,0,0,0,0,0,Early physical commonsense benchmark for video generation.
+DEVIL,2024,Text-to-video dynamics,Automatic/human,1,1,1,0,0,0,0,0,0,0,0,0,1,0,Dynamics perspective but not a full physical law suite.
+ChronoMagic-Bench,2024,Metamorphic/time-lapse video,Human/VLM,1,1,1,0,0,1,0,1,1,0,0,0,1,0,Useful for long-term physical/biological/chemical transformations.
+Neuro-Symbolic Evaluation,2024,Text-to-video formal constraints,Formal/VLM,1,1,1,1,1,0,0,0,0,0,1,1,1,0,Maps prompts/videos into temporal logic; strong for constraint satisfaction.
+WorldSimBench,2024,World simulators,Automatic/task/human,1,1,1,1,1,1,0,0,0,0,1,1,2,1,Evaluates perceptual and manipulative aspects of world simulators.
+WorldScore,2025,World generation,Metric/VLM/human,1,2,2,1,1,0,0,0,0,0,1,1,2,0,Unified world-generation benchmark for controllability quality and dynamics.
+Physics-IQ,2025,Video physical principles,VLM/human,2,1,1,2,2,2,1,2,2,2,0,1,0,0,Covers broader physics including fluids optics mechanics magnetism thermodynamics.
+PhysBench,2025,VLM physical-world understanding,VQA/task,1,1,1,2,1,2,0,1,1,0,1,1,0,0,Evaluates VLM physical understanding rather than video generation directly.
+WorldModelBench,2025,Video generation as world models,VLM/human,1,2,2,1,1,1,0,0,0,0,1,1,1,0,Instruction following and physics adherence for world-model-like generation.
+VideoPhy-2,2025,Action-centric physical commonsense,VLM/human,2,1,1,2,2,1,0,0,0,0,1,1,0,0,Action-centric extension of physical commonsense evaluation.
+T2VPhysBench,2025,Text-to-video physical laws,VLM/human,3,1,1,2,2,2,2,1,1,1,1,1,0,0,First-principles physical consistency in T2V across multiple laws.
+WorldLens,2025,Driving world models,Task/human/automatic,1,2,3,1,2,1,0,0,0,0,3,2,2,2,Full-spectrum driving evaluation including action following and geometry/behavior.
+AV-Phys Bench,2026,Audio-video physical consistency,VLM/human,1,1,1,1,1,1,0,0,0,0,1,0,0,0,Cross-modal physical commonsense in joint audio-video generation.
+WorldBench,2026,Diagnostic world-model physics,VLM/human,2,2,2,2,2,2,1,1,1,1,1,2,1,0,Disentangles physical concepts for diagnostic evaluation.
+WorldMark,2026,Interactive video world models,Task/VLM/human,1,2,2,1,2,1,0,0,0,0,3,1,3,3,Unified benchmark suite for interactive video world models.
+iWorld-Bench,2026,Interactive world models,Task/VLM/human,1,2,2,1,2,1,0,0,0,0,3,1,3,3,Interactive world models with unified action generation framework.
+PhyGround,2026,Criteria-grounded physical reasoning,VLM/human/model,3,2,1,3,3,2,2,2,2,2,1,2,0,0,Criteria-grounded per-law reasoning and PhyJudge.
+PhysInOne,2026,Visual physics learning and reasoning,Simulator/ground truth/task,3,2,2,3,3,2,2,3,3,2,1,2,1,0,Large synthetic visual physics suite with many physical phenomena and multimodal annotations.
+WorldArena 2.0,2026,Embodied world models,Task/simulator/VLM,1,2,2,2,2,2,1,1,0,0,3,2,3,3,Embodied evaluation across modalities functions and platforms.
+QuantiPhy,2025,VLM quantitative kinematics,Quantitative measurement,1,0,1,0,0,0,0,0,0,0,0,0,0,0,Quantitative size velocity acceleration reasoning from video; judge reliability probe.
+PDI-Bench,2026,Geometric video world-model evaluation,Quantitative geometry,0,1,3,0,0,0,0,0,0,0,0,0,1,0,Quantitative projective-geometry residuals for scale-depth motion and rigidity.
+MIND,2026,Interactive video world models,Task/VLM/automatic,0,2,1,0,0,0,0,0,0,0,3,1,3,3,Closed-loop memory consistency and action control benchmark for open-domain world models.
+PhyGenBench,2024,Text-to-video physical commonsense,VLM/LLM/human,2,1,1,2,2,2,1,1,1,1,0,1,0,0,160 prompts across 27 physical laws with hierarchical automated evaluation.
+VBench-2.0,2025,Intrinsic faithfulness video generation,VLM/LLM/specialist/human,1,1,1,1,1,1,0,0,0,0,1,0,1,0,Adds physics and commonsense dimensions beyond superficial video faithfulness.
+PhyCoBench,2025,Physical coherence video generation,Optical-flow predictor/human,2,1,1,1,2,1,1,0,0,0,0,0,1,0,Optical-flow guided frame prediction benchmark over seven physical principle categories.
+IPV-Bench,2025,Impossible and anti-reality videos,VLM/human,1,1,1,1,1,0,0,0,0,0,1,3,0,0,Evaluates generation and understanding of videos that defy physical biological geographical or social laws.
+PhyWorldBench,2025,Text-to-video physical realism,Human/MLLM,3,2,2,2,2,2,2,1,1,1,1,2,0,0,Large prompt suite over fundamental composite and anti-physics scenarios.
+Physion-Eval,2026,Generated video physical realism,Expert human reasoning,2,2,2,2,2,2,1,2,1,1,1,1,1,0,Expert reasoning traces and localized physical glitches in generated videos.

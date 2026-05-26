@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="430" viewBox="0 0 1110 430">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+<path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+</marker>
+<style>text{font-family:Arial, sans-serif}.title{font-size:22px;font-weight:700;fill:#111827}.subtitle{font-size:12px;fill:#4b5563}.label{font-size:13px;font-weight:700;fill:#111827}.small{font-size:11px;fill:#334155}.tiny{font-size:10px;fill:#475569}</style>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="36" class="title">From Visual Realism to Physical Validity</text>
+<text x="28" y="58" class="subtitle">Different world-model lineages converge on the same requirement: physically valid futures under intervention.</text>
+<rect x="40" y="105" width="165" height="120" rx="10" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="56" y="133" class="label">Model-based RL</text>
+<text x="56" y="157" class="small" text-anchor="start">Latent imagination</text>
+<text x="56" y="172" class="small" text-anchor="start">Planning from pixels</text>
+<text x="56" y="187" class="small" text-anchor="start">Task dynamics</text>
+<rect x="255" y="105" width="165" height="120" rx="10" fill="#dcfce7" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="271" y="133" class="label">Neural simulators</text>
+<text x="271" y="157" class="small" text-anchor="start">Objects, particles</text>
+<text x="271" y="172" class="small" text-anchor="start">Graph dynamics</text>
+<text x="271" y="187" class="small" text-anchor="start">Differentiable physics</text>
+<rect x="470" y="105" width="165" height="120" rx="10" fill="#fef3c7" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="486" y="133" class="label">Video generators</text>
+<text x="486" y="157" class="small" text-anchor="start">Large visual priors</text>
+<text x="486" y="172" class="small" text-anchor="start">Long video synthesis</text>
+<text x="486" y="187" class="small" text-anchor="start">Implicit dynamics</text>
+<rect x="685" y="105" width="165" height="120" rx="10" fill="#fae8ff" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="701" y="133" class="label">Interactive worlds</text>
+<text x="701" y="157" class="small" text-anchor="start">Action-conditioned</text>
+<text x="701" y="172" class="small" text-anchor="start">Memory and control</text>
+<text x="701" y="187" class="small" text-anchor="start">Closed-loop drift</text>
+<rect x="900" y="105" width="165" height="120" rx="10" fill="#ffe4e6" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="916" y="133" class="label">Embodied systems</text>
+<text x="916" y="157" class="small" text-anchor="start">Robotics, driving</text>
+<text x="916" y="172" class="small" text-anchor="start">Safety and utility</text>
+<text x="916" y="187" class="small" text-anchor="start">Interventions</text>
+<line x1="205" y1="165" x2="250" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="420" y1="165" x2="465" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="635" y1="165" x2="680" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="850" y1="165" x2="895" y2="165" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="305" y="295" width="470" height="104" rx="14" fill="#eef2ff" stroke="#818cf8" stroke-width="1.2"/>
+<text x="540" y="326" class="label" text-anchor="middle">Physically Consistent World Models</text>
+<text x="540" y="352" class="small" text-anchor="middle">visual realism + geometric state + dynamics + action causality + counterfactual validity</text>
+<line x1="122" y1="228" x2="540" y2="292" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="337" y1="228" x2="540" y2="292" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="552" y1="228" x2="540" y2="292" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="767" y1="228" x2="540" y2="292" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<line x1="982" y1="228" x2="540" y2="292" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+</svg>
